@@ -573,12 +573,7 @@ Jumlah RT di kelurahan berapa?,jumlah_rt
 Berapa banyak RT yang ada?,jumlah_rt
 Ada berapa RT yang terdaftar?,jumlah_rt
 Tampilkan jumlah RT,jumlah_rt
-Berapa jumlah RW di kelurahan?,jumlah_rw
-Ada berapa RW di kelurahan?,jumlah_rw
-Jumlah RW di kelurahan berapa?,jumlah_rw
 Berapa banyak RW yang ada di kelurahan?,jumlah_rw
-Ada berapa RW yang terdaftar?,jumlah_rw
-Tampilkan jumlah RW,jumlah_rw
 Berapa total RW di kelurahan?,jumlah_rw
 Total RW di kelurahan berapa?,jumlah_rw
 Berapa RW yang ada?,jumlah_rw
@@ -593,12 +588,8 @@ Ada berapa wilayah RW?,jumlah_rw
 Berapa RW yang tercatat?,jumlah_rw
 Jumlah wilayah RW ada berapa?,jumlah_rw
 Berapa jumlah wilayah RW?,jumlah_rw
-Berapa jumlah RT di kelurahan?,jumlah_rt
-Ada berapa RT di kelurahan?,jumlah_rt
-Jumlah RT di kelurahan berapa?,jumlah_rt
+Ada berapa jumlah RT di kelurahan?,jumlah_rt
 Berapa banyak RT yang ada di kelurahan?,jumlah_rt
-Ada berapa RT yang terdaftar?,jumlah_rt
-Tampilkan jumlah RT,jumlah_rt
 Berapa total RT di kelurahan?,jumlah_rt
 Total RT di kelurahan berapa?,jumlah_rt
 Berapa RT yang ada?,jumlah_rt
@@ -669,18 +660,7 @@ Tampilkan data warga stunting,data_kesejahteraan
 Lihat warga penerima data stunting,data_kesejahteraan
 Cari data stunting warga,data_kesejahteraan
 Tampilkan warga stunting di RW 05,data_kesejahteraan
-Tampilkan penduduk bernama Budi,data_penduduk
-Cari penduduk bernama Budi,data_penduduk
-Tampilkan data warga bernama Budi,data_penduduk
-Cari data penduduk dengan nama Budi,data_penduduk
-Saya ingin mencari penduduk bernama Budi,data_penduduk
-Lihat data warga dengan nama Budi,data_penduduk
-Tampilkan warga stunting,data_kesejahteraan
-Cari warga yang mengalami stunting,data_kesejahteraan
-Tampilkan data warga stunting,data_kesejahteraan
 Lihat data warga stunting,data_kesejahteraan
-Cari data stunting warga,data_kesejahteraan
-Tampilkan warga stunting di RW 05,data_kesejahteraan
 Tampilkan pegawai ASN,data_pegawai
 Tampilkan pegawai PPPK,data_pegawai
 Berapa pegawai ASN,data_pegawai
@@ -691,7 +671,6 @@ Siapa saja pegawai ASN,data_pegawai
 Siapa saja pegawai PPPK,data_pegawai
 Data pegawai ASN,data_pegawai
 Data pegawai PPPK,data_pegawai
-Tampilkan agenda kelurahan,data_agenda
 Tampilkan agenda PKK,data_agenda
 Berapa agenda kelurahan,data_agenda
 Berapa agenda PKK,data_agenda

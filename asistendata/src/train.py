@@ -4,12 +4,18 @@ import sys
 import pandas as pd
 import joblib
 import numpy as np
+import matplotlib.pyplot as plt
 
-from sklearn.model_selection import train_test_split, StratifiedKFold, cross_val_score
+from sklearn.model_selection import StratifiedKFold, cross_val_score
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import Pipeline
-from sklearn.metrics import accuracy_score, classification_report
+from sklearn.metrics import (
+    accuracy_score,
+    classification_report,
+    ConfusionMatrixDisplay,
+    confusion_matrix,
+)
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 SRC_ROOT = Path(__file__).resolve().parent
@@ -28,6 +34,7 @@ except ModuleNotFoundError:
 
 
 DATASET_PATH = PROJECT_ROOT / "dataset" / "dataset_intent_sadeka.csv"
+TEST_DATASET_PATH = PROJECT_ROOT / "dataset" / "dataset_uji.csv"
 MODEL_PATH = PROJECT_ROOT / "models" / "model_intent_sadeka.pkl"
 
 MODEL_PATH.parent.mkdir(parents=True, exist_ok=True)
@@ -109,81 +116,6 @@ else:
 
 
 
-X_train, X_test, y_train, y_test = train_test_split(
-    X,
-    y,
-    test_size=0.20,
-    random_state=42,
-    stratify=y
-)
-
-
-
-
-
-TRAIN_DATA_PATH = PROJECT_ROOT / "dataset" / "data_latih.csv"
-TEST_DATA_PATH = PROJECT_ROOT / "dataset" / "data_uji.csv"
-
-
-train_indices = X_train.index
-test_indices = X_test.index
-
-
-data_latih = df.loc[train_indices, ["pertanyaan", "intent"]].copy()
-data_uji = df.loc[test_indices, ["pertanyaan", "intent"]].copy()
-
-
-data_latih.to_csv(TRAIN_DATA_PATH, index=False)
-data_uji.to_csv(TEST_DATA_PATH, index=False)
-
-print("\n=== DATA LATIH & DATA UJI ===")
-print(f"Data latih disimpan : {TRAIN_DATA_PATH}")
-print(f"Jumlah data latih   : {len(data_latih)}")
-
-print(f"Data uji disimpan   : {TEST_DATA_PATH}")
-print(f"Jumlah data uji     : {len(data_uji)}")
-
-print("\n=== PEMBAGIAN DATA (untuk classification report) ===")
-print(f"Data training : {len(X_train)}")
-print(f"Data testing  : {len(X_test)}")
-
-model.fit(X_train, y_train)
-y_pred = model.predict(X_test)
-
-accuracy = accuracy_score(y_test, y_pred)
-
-print("\n=== HASIL EVALUASI (holdout test set) ===")
-print(f"Accuracy : {accuracy:.4f}")
-
-print("\nClassification Report:")
-print(classification_report(y_test, y_pred, zero_division=0))
-
-
-
-
-
-
-
-
-proba = model.predict_proba(X_test)
-max_proba = proba.max(axis=1)
-benar = (y_pred == y_test.values)
-
-print("\n=== DISTRIBUSI CONFIDENCE (holdout test set) ===")
-print(f"Confidence rata-rata saat BENAR : {max_proba[benar].mean():.3f}")
-if (~benar).sum() > 0:
-    print(f"Confidence rata-rata saat SALAH : {max_proba[~benar].mean():.3f}")
-print("Gunakan nilai di antara keduanya sebagai CONFIDENCE_THRESHOLD di assistant.py.")
-
-
-
-
-
-
-
-
-
-print("\n=== TRAINING MODEL FINAL (seluruh data) ===")
 model.fit(X, y)
 print("Training selesai.")
 
@@ -192,3 +124,84 @@ joblib.dump(model, MODEL_PATH)
 print("\n=== MODEL ===")
 print("Model berhasil disimpan di:")
 print(MODEL_PATH)
+
+
+
+
+
+test_df = pd.read_csv(TEST_DATASET_PATH)
+required_columns = {"pertanyaan", "intent"}
+missing_columns = required_columns.difference(test_df.columns)
+if missing_columns:
+    raise ValueError(
+        f"{TEST_DATASET_PATH} tidak memiliki kolom yang diperlukan: "
+        f"{', '.join(sorted(missing_columns))}"
+    )
+if test_df.empty:
+    raise ValueError(f"{TEST_DATASET_PATH} tidak berisi data.")
+
+X_test = test_df["pertanyaan"].apply(preprocess_text)
+y_test = test_df["intent"]
+
+print("\n=== EVALUASI DATA UJI TERPISAH ===")
+print(f"Data latih final : {len(X)}")
+print(f"Data uji         : {len(X_test)}")
+
+saved_model = joblib.load(MODEL_PATH)
+y_pred = saved_model.predict(X_test)
+
+hasil_prediksi = pd.DataFrame({
+    "Pertanyaan": test_df["pertanyaan"].reset_index(drop=True),
+    "Ground Truth": y_test.reset_index(drop=True),
+    "Predicted Intent": y_pred,
+})
+hasil_prediksi["Hasil"] = (
+    hasil_prediksi["Ground Truth"] == hasil_prediksi["Predicted Intent"]
+).map({True: "Benar", False: "Salah"})
+
+print("\n=== HASIL PREDIKSI ===")
+print(hasil_prediksi.to_string(index=False))
+
+accuracy = accuracy_score(y_test, y_pred)
+print("\n=== HASIL EVALUASI DATA UJI ===")
+print(f"Accuracy : {accuracy:.4f}")
+
+print("\nClassification Report:")
+print(classification_report(y_test, y_pred, zero_division=0))
+
+labels = saved_model.classes_
+matrix = confusion_matrix(y_test, y_pred, labels=labels)
+
+print("\nJumlah data confusion matrix:", int(matrix.sum()))
+
+fig, ax = plt.subplots(figsize=(14, 11))
+ConfusionMatrixDisplay(
+    confusion_matrix=matrix,
+    display_labels=labels,
+).plot(
+    ax=ax,
+    cmap="Blues",
+    values_format="d",
+    xticks_rotation=45,
+    colorbar=True,
+)
+ax.set_title("Confusion Matrix Asisten Data", fontsize=16, pad=20)
+ax.set_xlabel("Predicted Label", fontsize=12)
+ax.set_ylabel("True Label", fontsize=12)
+plt.xticks(fontsize=9, ha="right")
+plt.yticks(fontsize=9)
+plt.tight_layout()
+
+matrix_path = SRC_ROOT / "confusion_matrix.png"
+plt.savefig(matrix_path, dpi=300, bbox_inches="tight")
+print(f"\nConfusion matrix disimpan di: {matrix_path}")
+plt.close(fig)
+
+proba = saved_model.predict_proba(X_test)
+max_proba = proba.max(axis=1)
+benar = y_pred == y_test.values
+
+print("\n=== DISTRIBUSI CONFIDENCE (data uji terpisah) ===")
+print(f"Confidence rata-rata saat BENAR : {max_proba[benar].mean():.3f}")
+if (~benar).sum() > 0:
+    print(f"Confidence rata-rata saat SALAH : {max_proba[~benar].mean():.3f}")

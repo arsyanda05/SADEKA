@@ -1,4 +1,6 @@
 joblib
+matplotlib
+pandas
 psycopg2-binary
 scikit-learn
 Sastrawi

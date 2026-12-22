@@ -1,0 +1,171 @@
+pertanyaan,intent
+Warga yang dapat bantuan sembako di RT 06 siapa aja ya?,data_kesejahteraan
+Ada anak putus sekolah nggak di wilayah kita?,data_kesejahteraan
+Tolong cek data balita stunting di RW 03,data_kesejahteraan
+Rumah tidak layak huni yang sudah dibantu ada berapa?,data_kesejahteraan
+Siapa saja penerima beasiswa tahun ini?,data_kesejahteraan
+Minta daftar ibu hamil di RT 02 dong,data_kesejahteraan
+"Pak, tolong dicarikan data warga penerima bantuan sosial",data_kesejahteraan
+Berapa anak yang putus sekolah di RW 08?,data_kesejahteraan
+Rutilahu di RW 05 sudah ada yang diperbaiki belum?,data_kesejahteraan
+Mau lihat catatan kesejahteraan warga bu,data_kesejahteraan
+Yang terdaftar sebagai penerima PKH siapa saja?,data_kesejahteraan
+Tolong tampilkan data warga kurang mampu,data_kesejahteraan
+Bayi stunting di RT 01 ada yang belum ditangani?,data_kesejahteraan
+Daftar ibu hamil yang perlu dipantau,data_kesejahteraan
+Ada berapa penerima beasiswa di RW 02?,data_kesejahteraan
+Cariin data warga atas nama Slamet,data_penduduk
+Siapa saja yang tinggal di RT 04 RW 02?,data_penduduk
+Tolong lihat NIK warga bernama Wulan,data_penduduk
+Daftar penduduk yang alamatnya di RW 08,data_penduduk
+Mau lihat data kependudukan RT 06,data_penduduk
+Penduduk yang sudah meninggal di RW 03 siapa saja?,data_penduduk
+Warga yang statusnya sudah pindah di RT 02 siapa aja?,data_penduduk
+Tampilkan penduduk berjenis kelamin perempuan,data_penduduk
+Cek NIK atas nama Hendra,data_penduduk
+Tolong tampilkan semua warga di wilayah kami,data_penduduk
+Data kependudukan untuk RT 09 dong,data_penduduk
+Saya mau cari warga namanya Lestari,data_penduduk
+Daftar penduduk laki-laki,data_penduduk
+Siapa aja warga yang masih aktif di RW 01?,data_penduduk
+Riwayat perubahan data atas nama Slamet,data_histori_penduduk
+Siapa saja yang statusnya berubah bulan lalu?,data_histori_penduduk
+Tolong lihat catatan perubahan data warga,data_histori_penduduk
+Histori mutasi penduduk dong,data_histori_penduduk
+Kapan Pak Hendra tercatat pindah?,data_histori_penduduk
+Warga yang berubah status jadi meninggal tahun ini siapa saja?,data_histori_penduduk
+Log perubahan penduduk yang terbaru,data_histori_penduduk
+Ada riwayat pindah domisili atas nama Lestari?,data_histori_penduduk
+Mau cek jejak perubahan data warga,data_histori_penduduk
+Perubahan data penduduk terakhir apa saja ya?,data_histori_penduduk
+Rekap mutasi warga pindah dan meninggal,data_histori_penduduk
+Tampilkan perubahan status penduduk bulan ini,data_histori_penduduk
+Histori data kependudukan Wulan,data_histori_penduduk
+Siapa yang terakhir diubah datanya?,data_histori_penduduk
+Lampu jalan yang mati di RT 05 ada berapa?,data_infrastruktur
+Cek kondisi selokan di RW 06,data_infrastruktur
+CCTV di pos ronda masih nyala nggak?,data_infrastruktur
+Titik PJU yang rusak di wilayah RW 02,data_infrastruktur
+Saluran air yang tersumbat di RT 03 tolong dicek,data_infrastruktur
+Tolong data kamera CCTV kelurahan,data_infrastruktur
+Siapa penanggung jawab lampu jalan di RT 08?,data_infrastruktur
+Panjang saluran di RW 04 berapa?,data_infrastruktur
+Daftar sarana prasarana yang butuh perbaikan,data_infrastruktur
+Lampu penerangan jalan yang kondisinya baik,data_infrastruktur
+Lokasi CCTV terpasang di mana saja?,data_infrastruktur
+Saluran apa saja yang dibangun tahun 2024?,data_infrastruktur
+Ada berapa lampu PJU di kelurahan?,data_infrastruktur
+Minggu depan ada kegiatan apa di kelurahan?,data_agenda
+Besok ada rapat nggak?,data_agenda
+Posyandu RW 03 jadwalnya hari apa?,data_agenda
+Agenda PKK bulan ini apa saja?,data_agenda
+Kapan acara lomba 17 Agustus dilaksanakan?,data_agenda
+Hari ini ada kegiatan apa?,data_agenda
+Jadwal pertemuan RT minggu ini,data_agenda
+Kegiatan kelurahan bulan depan apa aja?,data_agenda
+Kapan senam sehat bareng warga?,data_agenda
+Siapa PIC kegiatan kerja bakti?,data_agenda
+Rapat koordinasi kapan dilaksanakan?,data_agenda
+Lihat kalender kegiatan kelurahan,data_agenda
+Ada pengingat agenda untuk besok?,data_agenda
+Warung makan yang sudah terdaftar di RW 02 apa saja?,data_umkm
+Siapa pemilik usaha laundry di kelurahan?,data_umkm
+Tolong cariin NIB usaha atas nama Bu Yati,data_umkm
+Daftar pelaku usaha mikro di RT 07,data_umkm
+UMKM di wilayah kita ada yang jual kerajinan?,data_umkm
+Mau lihat data UMKM yang sudah punya NIB,data_umkm
+Usaha kecil warga di RW 09 siapa saja?,data_umkm
+Ada berapa pedagang yang terdaftar sebagai UMKM?,data_umkm
+Alamat usaha milik Pak Joko di mana?,data_umkm
+Data pelaku UMKM dong,data_umkm
+Jenis usaha apa saja yang ada di RT 03?,data_umkm
+Rekap UMKM per RW,data_umkm
+Boleh minta data kepegawaian di kelurahan ini?,data_pegawai
+Pegawai yang statusnya P3K ada siapa saja?,data_pegawai
+Daftar pegawai bagian pelayanan,data_pegawai
+Ada berapa ASN di kantor kelurahan?,data_pegawai
+Siapa kasi kesejahteraan rakyat sekarang?,data_pegawai
+Data staf honorer,data_pegawai
+Cari data pegawai atas nama Bu Ratna,data_pegawai
+Siapa yang menjabat sekretaris kelurahan?,data_pegawai
+Berapa orang pegawai di kelurahan ini?,data_pegawai
+Lihat biodata pegawai,data_pegawai
+Pegawai yang bertugas di seksi pembangunan,data_pegawai
+Rekap jumlah pegawai ASN dan PPPK,data_pegawai
+Totalnya warga kita berapa orang sih?,jumlah_penduduk
+Jumlah penduduk RT 06 berapa?,jumlah_penduduk
+Berapa jiwa yang tinggal di RW 05?,jumlah_penduduk
+Ada berapa warga perempuan di kelurahan?,jumlah_penduduk
+Hitung penduduk laki-laki di RW 03,jumlah_penduduk
+Total warga yang berstatus aktif berapa?,jumlah_penduduk
+Penduduk RT 02 ada berapa orang?,jumlah_penduduk
+Tolong rekap jumlah warga per RW,jumlah_penduduk
+Berapa warga yang sudah pindah dari RW 07?,jumlah_penduduk
+Kira-kira ada berapa penduduk di wilayah ini?,jumlah_penduduk
+Berapa jumlah warga laki-laki di RT 08?,jumlah_penduduk
+Surat keluar bulan kemarin ada apa saja?,data_surat
+Cari surat dari kecamatan,data_surat
+Berapa surat masuk yang belum dibalas?,data_surat
+Tolong lihat arsip surat keterangan domisili,data_surat
+Nomor surat terakhir yang dikeluarkan berapa?,data_surat
+Daftar surat undangan yang masuk minggu ini,data_surat
+Ada surat baru nggak hari ini?,data_surat
+Rekap surat masuk dan keluar,data_surat
+Mau cari surat nomor 045 tahun ini,data_surat
+Surat edaran dari dinas apa saja?,data_surat
+Surat pengajuan saya sudah sampai tahap mana ya?,data_tracking_surat
+"Kok surat saya belum jadi-jadi, sudah diproses belum?",data_tracking_surat
+Status permohonan surat nomor 12 gimana?,data_tracking_surat
+Cek tracking surat saya,data_tracking_surat
+Surat yang saya ajukan minggu lalu sudah selesai?,data_tracking_surat
+Tahapan proses pengajuan surat sampai mana?,data_tracking_surat
+Surat saya masih menunggu tanda tangan lurah ya?,data_tracking_surat
+Bisa tolong dilacak pengajuan surat saya?,data_tracking_surat
+Proses surat saya sudah di meja siapa?,data_tracking_surat
+Info perkembangan permohonan surat,data_tracking_surat
+Siapa saja ahli waris dari almarhum Slamet?,data_ahli_waris
+Tolong tampilkan data ahli waris yang baru diajukan,data_ahli_waris
+Ahli waris atas nama Wulan hubungannya apa?,data_ahli_waris
+Ahli waris yang hubungannya sebagai cucu siapa saja?,data_ahli_waris
+Berkas ahli waris untuk almarhum Hendra,data_ahli_waris
+Mau lihat daftar pemohon ahli waris,data_ahli_waris
+Ada berapa pengajuan ahli waris?,data_ahli_waris
+Data pewaris dan ahli warisnya tolong,data_ahli_waris
+Cek ahli waris almarhumah Lestari,data_ahli_waris
+Ahli waris yang terdaftar bulan ini siapa saja?,data_ahli_waris
+File apa saja yang sudah diunggah ke sistem?,data_dokumen
+Cari dokumen hasil scan,data_dokumen
+Dokumen yang terakhir saya upload mana ya?,data_dokumen
+Lihat arsip dokumen digital,data_dokumen
+Ada berapa file dokumen tersimpan?,data_dokumen
+Hasil OCR kemarin disimpan di mana?,data_dokumen
+Dokumen bernama laporan bulanan ada nggak?,data_dokumen
+Tampilkan berkas yang diunggah hari ini,data_dokumen
+RT di kelurahan ini ada berapa?,jumlah_rt
+Kelurahan kita punya berapa RT?,jumlah_rt
+Mau tau total RT yang ada,jumlah_rt
+Berapa sih jumlah RT-nya?,jumlah_rt
+Tolong hitung jumlah RT di kelurahan,jumlah_rt
+Total wilayah RT berapa?,jumlah_rt
+Ada berapa RT di Manukan Kulon?,jumlah_rt
+Berapa banyak RT yang terdata di sistem?,jumlah_rt
+RW di kelurahan ini ada berapa?,jumlah_rw
+Kelurahan kita punya berapa RW?,jumlah_rw
+Mau tau total RW yang ada,jumlah_rw
+Berapa sih jumlah RW-nya?,jumlah_rw
+Tolong hitung jumlah RW di kelurahan,jumlah_rw
+Total wilayah RW berapa?,jumlah_rw
+Ada berapa RW di Manukan Kulon?,jumlah_rw
+Berapa banyak RW yang terdata di sistem?,jumlah_rw
+Siapa wali kota Surabaya sekarang?,out_of_scope
+Berapa harga bensin sekarang?,out_of_scope
+Kamu lagi ngapain?,out_of_scope
+Tolong buatkan caption instagram,out_of_scope
+Besok hujan nggak ya?,out_of_scope
+Siapa yang menciptakan telepon?,out_of_scope
+Rekomendasi hp murah dong,out_of_scope
+Bisa bantu kerjain tugas kuliah saya?,out_of_scope
+Berapa kurs dolar hari ini?,out_of_scope
+Apa ibu kota Jepang?,out_of_scope
+Gimana cara masak rendang?,out_of_scope
+"Selamat siang, terima kasih ya",out_of_scope
