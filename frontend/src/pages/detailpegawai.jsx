@@ -905,7 +905,7 @@ function DetailPegawai({
                           onClick={() =>
                             handleOpenFile(
                               item.sertifikat,
-                              "diklat"
+                              "sertifikat-diklat"
                             )
                           }
                         >
